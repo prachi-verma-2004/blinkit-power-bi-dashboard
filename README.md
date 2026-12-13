@@ -32,3 +32,7 @@ This project focuses on analyzing Blinkit's sales data using Microsoft Power BI.
 - DAX Measures
 - Interactive Dashboard Development
 - Business Data Analysis
+
+  ## Dashboard Preview
+<img width="1121" height="635" alt="blinkit-dashboard png" src="https://github.com/user-attachments/assets/f388b52d-f586-44af-9551-6b9b67a38da3" />
+
